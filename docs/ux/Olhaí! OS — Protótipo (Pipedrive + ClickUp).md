@@ -152,3 +152,15 @@ Puxado do pipeline e das ordens de serviço · clique para abrir no painel
 **Entrega kit casal — OS #2210** Operação AN
 
 ouvindo ESC
+
+### Pipeline comercial
+
+Referências visuais atuais da tela de Pipeline comercial.
+
+#### Pipeline comercial — tema claro
+
+![Pipeline comercial — tema claro](references/olhai-pipeline-claro.png)
+
+#### Pipeline comercial — tema escuro
+
+![Pipeline comercial — tema escuro](references/olhai-pipeline-escuro.png)
