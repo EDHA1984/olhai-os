@@ -1,5 +1,7 @@
 # Olhaí! OS · Quality Gates
 
+> Revisão de 23/12/2026. Conferir [estado da fundação](../governance/FOUNDATION_STATUS.md) e [decisões aplicáveis](../governance/DECISION_LOG.md) antes de executar. PR 01 designa o primeiro PR de código.
+
 **15 de dezembro de 2026 · V2.3 · Confidencial · Critérios candidatos para o 0B**
 
 Esses controles definem o aceite do candidato. As ferramentas correspondem à stack recomendada em [ENGINEERING_READINESS.md](../engineering/ENGINEERING_READINESS.md) e mudam para equivalentes se a base existente for aceita. Build e checagens ainda aguardam execução autorizada. Identifique a checagem, sua versão e a regra de aceite antes de escrever o workflow do PR 01.

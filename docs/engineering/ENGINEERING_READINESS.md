@@ -23,9 +23,13 @@
 
 ## 2. Repositório e CRM
 
-### Observação desta revisão
+### Situação verificada em 23/12/2026
 
-| Item pedido | Evidência atual | Resultado e encaminhamento |
+A [base pós-PR #4](../governance/FOUNDATION_STATUS.md) foi lida e a escrita em branch foi demonstrada. Os erros 404/403 abaixo pertencem à consulta de 15/12. Revalidar o ambiente de execução, os controles e a revisão antes de fechar B02.
+
+### Evidências históricas de 15/12/2026
+
+| Item pedido | Evidência de 15/12 | Resultado e encaminhamento |
 |---|---|---|
 | Acesso e árvore local | O workspace contém o pacote V2.3. A verificação de raiz Git falhou e não foi localizada cópia de trabalho autorizada do Olhaí! OS | Inspeção direta da implementação indisponível |
 | Consulta do GitHub | Sessão web sem login exibiu HTTP 404 em [EDHA1984/olhai-os](https://github.com/EDHA1984/olhai-os). O CLI não tinha autenticação utilizável. A consulta HTTP ao endpoint de API recebeu 403 | O acesso nesta sessão foi insuficiente. Os retornos não identificam estado da árvore, plano, visibilidade atual ou proteção |

@@ -1,5 +1,7 @@
 # Olhaí! OS · Backlog da fundação
 
+> Revisão de 23/12/2026. Conferir [estado da fundação](../governance/FOUNDATION_STATUS.md) e [decisões aplicáveis](../governance/DECISION_LOG.md) antes de executar. PR 01 designa o primeiro PR de código.
+
 **15 de dezembro de 2026 · V2.3 · Confidencial · Fila proposta para o Gate 0B**
 
 Liberações e donos em [ENGINEERING_READINESS.md](ENGINEERING_READINESS.md). Critérios de integração em [QUALITY_GATES.md](../quality/QUALITY_GATES.md). Todos os PRs, testes e tarefas de execução abaixo estão **propostos e pendentes de autorização**. A base corrente do repositório ainda precisa ser confirmada.

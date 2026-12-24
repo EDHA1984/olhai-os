@@ -4,7 +4,11 @@
 
 O primeiro PR de código do Olhaí! OS entrega build reproduzível, testes mínimos, fronteiras entre módulos e checagens de PR. Neste documento, **PR 01** é o nome da etapa de bootstrap. **PR #1** é a numeração histórica relatada para a mudança documental no GitHub.
 
-## Base de referência
+## Revisão de 23/12/2026
+
+Ver [estado e evidências da base](../governance/FOUNDATION_STATUS.md). Usar o SHA completo da revisão autorizada na execução. O PR #1 estava aberto na conferência. As capturas e falhas de acesso a seguir documentam a revisão anterior.
+
+## Base histórica de 15/12/2026
 
 | Evidência | Estado |
 |---|---|
