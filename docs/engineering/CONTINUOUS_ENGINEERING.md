@@ -80,7 +80,7 @@ O auditor publica achado com ID, severidade, SHA, caminho, cenário sintético, 
 
 1. Identificar o candidato, escopo e permissões registradas. Atribuir trabalho em [EXECUTION_BACKLOG.md](EXECUTION_BACKLOG.md).
 2. Em paralelo, implementar no recorte autorizado, preparar decisão da próxima frente e auditar o impacto do diff corrente. Usar tarefas independentes da seção de paralelismo do backlog.
-3. Registrar base, novo head, candidato de integração, versão do contrato, matriz de checks e limites ainda abertos. Aplicar [QUALITY_GATES.md](QUALITY_GATES.md).
+3. Registrar base, novo head, candidato de integração, versão do contrato, matriz de checks e limites ainda abertos. Aplicar [QUALITY_GATES.md](../quality/QUALITY_GATES.md).
 4. Receber parecer independente, tratar exceções no PR ou replanejar apenas o que depende delas. Registrar verificação depois de novo commit.
 5. Integrar com autorização do dono humano competente. Verificar o resultado no destino e anexar a prova ao registro do PR. Em falha, aplicar a reversão definida no backlog e revalidar.
 6. Divulgar internamente estado por tarefa · proposta, autorizada, em implementação, candidata, testada no recorte, aceita ou bloqueada. A prova sintética muda apenas o estado do mecanismo ensaiado.
@@ -95,4 +95,4 @@ O auditor publica achado com ID, severidade, SHA, caminho, cenário sintético, 
 | Prova | Run/log sanitizado, massa sintética, controles positivo e negativo, resultado esperado e real |
 | Decisão | Revisores humanos, severidade, revalidação, exceção aceita e prazo, referência da autorização de integração |
 
-Ver [ENGINEERING_READINESS.md](ENGINEERING_READINESS.md), [QUALITY_GATES.md](QUALITY_GATES.md) e [OPENCLAUDE_BOOTSTRAP_PROMPT.md](OPENCLAUDE_BOOTSTRAP_PROMPT.md).
+Ver [ENGINEERING_READINESS.md](ENGINEERING_READINESS.md), [QUALITY_GATES.md](../quality/QUALITY_GATES.md) e [OPENCLAUDE_BOOTSTRAP_PROMPT.md](../ai-agents/OPENCLAUDE_BOOTSTRAP_PROMPT.md).

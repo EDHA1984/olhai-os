@@ -83,4 +83,4 @@ Pare ao entregar a evidência do PR 01. PR 02 requer autorização para o núcle
 
 ---
 
-Referências deste prompt no pacote atual · [ENGINEERING_READINESS.md](ENGINEERING_READINESS.md) · [CONTINUOUS_ENGINEERING.md](CONTINUOUS_ENGINEERING.md) · [QUALITY_GATES.md](QUALITY_GATES.md) · [EXECUTION_BACKLOG.md](EXECUTION_BACKLOG.md).
+Referências deste prompt no pacote atual · [ENGINEERING_READINESS.md](../engineering/ENGINEERING_READINESS.md) · [CONTINUOUS_ENGINEERING.md](../engineering/CONTINUOUS_ENGINEERING.md) · [QUALITY_GATES.md](../quality/QUALITY_GATES.md) · [EXECUTION_BACKLOG.md](../engineering/EXECUTION_BACKLOG.md).

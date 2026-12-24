@@ -2,7 +2,7 @@
 
 **15 de dezembro de 2026 · V2.3 · Confidencial · Critérios candidatos para o 0B**
 
-Esses controles definem o aceite do candidato. As ferramentas correspondem à stack recomendada em [ENGINEERING_READINESS.md](ENGINEERING_READINESS.md) e mudam para equivalentes se a base existente for aceita. Build e checagens ainda aguardam execução autorizada. Identifique a checagem, sua versão e a regra de aceite antes de escrever o workflow do PR 01.
+Esses controles definem o aceite do candidato. As ferramentas correspondem à stack recomendada em [ENGINEERING_READINESS.md](../engineering/ENGINEERING_READINESS.md) e mudam para equivalentes se a base existente for aceita. Build e checagens ainda aguardam execução autorizada. Identifique a checagem, sua versão e a regra de aceite antes de escrever o workflow do PR 01.
 
 ## 1. Matriz de merge
 
@@ -50,4 +50,4 @@ O relatório de execução registra ID do PR/tarefa, repositório, base e head c
 | Não aplicável | Exige motivo, verificação da ausência da capacidade e primeiro marco de aplicação |
 | Recomendação | Entra no backlog com dono e prazo. Não substitui critério obrigatório |
 
-Não há dispensa de falha de isolamento, sigilo, integridade de dinheiro/estoque, perda de dados, falsificação de evidência ou gate obrigatório do candidato. Uma limitação de ferramenta pode ser resolvida por meio equivalente previamente aceito, sem diminuir os critérios. Usar [CONTINUOUS_ENGINEERING.md](CONTINUOUS_ENGINEERING.md) para classificar o raio de impacto e [EXECUTION_BACKLOG.md](EXECUTION_BACKLOG.md) para os controles de cada entrega.
+Não há dispensa de falha de isolamento, sigilo, integridade de dinheiro/estoque, perda de dados, falsificação de evidência ou gate obrigatório do candidato. Uma limitação de ferramenta pode ser resolvida por meio equivalente previamente aceito, sem diminuir os critérios. Usar [CONTINUOUS_ENGINEERING.md](../engineering/CONTINUOUS_ENGINEERING.md) para classificar o raio de impacto e [EXECUTION_BACKLOG.md](../engineering/EXECUTION_BACKLOG.md) para os controles de cada entrega.

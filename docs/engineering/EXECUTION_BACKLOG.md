@@ -2,7 +2,7 @@
 
 **15 de dezembro de 2026 · V2.3 · Confidencial · Fila proposta para o Gate 0B**
 
-Liberações e donos em [ENGINEERING_READINESS.md](ENGINEERING_READINESS.md). Critérios de integração em [QUALITY_GATES.md](QUALITY_GATES.md). Todos os PRs, testes e tarefas de execução abaixo estão **propostos e pendentes de autorização**. A base corrente do repositório ainda precisa ser confirmada.
+Liberações e donos em [ENGINEERING_READINESS.md](ENGINEERING_READINESS.md). Critérios de integração em [QUALITY_GATES.md](../quality/QUALITY_GATES.md). Todos os PRs, testes e tarefas de execução abaixo estão **propostos e pendentes de autorização**. A base corrente do repositório ainda precisa ser confirmada.
 
 ## 1. Caminho crítico
 
