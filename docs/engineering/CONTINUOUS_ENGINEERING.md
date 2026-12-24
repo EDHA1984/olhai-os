@@ -1,5 +1,7 @@
 # Olhaí! OS · Continuous Engineering & Continuous Audit
 
+> Revisão de 23/12/2026. Conferir [estado da fundação](../governance/FOUNDATION_STATUS.md) e [decisões aplicáveis](../governance/DECISION_LOG.md) antes de executar. PR 01 designa o primeiro PR de código.
+
 **15 de dezembro de 2026 · V2.3 · Confidencial · Proposta para o Gate 0B**
 
 A unidade de trabalho é uma mudança pequena com dono, arquivos autorizados, contrato de referência e prova. A implementação e a revisão podem começar em paralelo a partir da mesma base aprovada. A integração acontece depois de checagens obrigatórias e revisão humana do candidato exato. O Blueprint e a governança da V2.3, documento 11, definem as regras de produto e precedência.

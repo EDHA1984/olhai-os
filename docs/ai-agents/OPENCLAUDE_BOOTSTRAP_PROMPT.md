@@ -1,5 +1,7 @@
 # Olhaí! OS · Prompt para iniciar o PR 01
 
+> Revisão de 23/12/2026. Conferir [estado da fundação](../governance/FOUNDATION_STATUS.md) e [decisões aplicáveis](../governance/DECISION_LOG.md) antes de executar. PR 01 designa o primeiro PR de código.
+
 **15 de dezembro de 2026 · V2.3 · Confidencial · Usar após liberação expressa do fundador**
 
 Este arquivo é um prompt para a primeira mudança de engenharia. Encaminhar com o registro B01–B04 preenchido, a evidência do inventário e os arquivos de referência acessíveis no ambiente aprovado. O mesmo prompt serve para Claude Code se essa for a instalação autorizada.
